@@ -3,7 +3,7 @@ import { Button } from './ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from './ui/card';
 import { ShoppingCart, Shield, Download, Clock, CheckCircle2 } from 'lucide-react';
 
-const KIRVANO_CHECKOUT_URL = 'https://pay.kirvano.com/abd53059-75bb-4919-b153-de3d022e3771';
+const KIRVANO_CHECKOUT_URL = process.env.REACT_APP_KIRVANO_CHECKOUT_URL || 'https://pay.kirvano.com/abd53059-75bb-4919-b153-de3d022e3771';
 
 const LeadCapture = () => {
   const handleCheckout = () => {

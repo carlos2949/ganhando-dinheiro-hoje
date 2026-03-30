@@ -7,7 +7,7 @@ import LeadCapture from '../components/LeadCapture';
 import { Button } from '../components/ui/button';
 import { ArrowUp } from 'lucide-react';
 
-const KIRVANO_CHECKOUT_URL = 'https://pay.kirvano.com/abd53059-75bb-4919-b153-de3d022e3771';
+const KIRVANO_CHECKOUT_URL = process.env.REACT_APP_KIRVANO_CHECKOUT_URL || 'https://pay.kirvano.com/abd53059-75bb-4919-b153-de3d022e3771';
 
 const Home = () => {
   const [showQuiz, setShowQuiz] = useState(false);
