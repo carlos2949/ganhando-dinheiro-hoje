@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/ganhando-dinheiro-hoje/static/css/main.46781cd9.css",
+    "main.js": "/ganhando-dinheiro-hoje/static/js/main.2feb13a4.js",
+    "index.html": "/ganhando-dinheiro-hoje/index.html",
+    "main.46781cd9.css.map": "/ganhando-dinheiro-hoje/static/css/main.46781cd9.css.map",
+    "main.2feb13a4.js.map": "/ganhando-dinheiro-hoje/static/js/main.2feb13a4.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.46781cd9.css",
+    "static/js/main.2feb13a4.js"
+  ]
+}
