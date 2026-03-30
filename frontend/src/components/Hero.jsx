@@ -18,8 +18,8 @@ const Hero = ({ onGetStarted }) => {
 
           {/* Main Heading */}
           <h1 className="hero-title text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
-            Descubra Como Ganhar Dinheiro na Internet de Forma{' '}
-            <span className="text-gradient">Simples e Prática</span>
+            Ganhar Dinheiro de Forma{' '}
+            <span className="text-gradient">Simples Hoje</span>
           </h1>
 
           {/* Subheading */}
