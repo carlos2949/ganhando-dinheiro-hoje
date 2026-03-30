@@ -89,7 +89,7 @@ const Quiz = ({ onComplete }) => {
                 className="w-full cta-button"
                 onClick={onComplete}
               >
-                Baixar Ebook Gratuito Agora
+                Garantir Meu Ebook por R$ 19,99
                 <ChevronRight className="ml-2 w-5 h-5" />
               </Button>
             </CardContent>
